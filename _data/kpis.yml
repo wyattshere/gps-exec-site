@@ -12,7 +12,7 @@
   as_of: "2026-12-15"
   source:
     title: X-Team meeting deck, 2026-12-15
-    where: Wyatt's GPS working files
+    where: GPS team working files
 - id: K-G1-2
   goal: G1
   name: GPS components with a named business owner
@@ -33,7 +33,7 @@
   compare_label: October 2025
   source:
     title: X-Team meeting deck, 2026-12-15
-    where: Wyatt's GPS working files
+    where: GPS team working files
 - id: K-G2-2
   goal: G2
   name: Administrator Navigator views (October)
@@ -45,7 +45,7 @@
   compare_label: October 2025
   source:
     title: X-Team meeting deck, 2026-12-15
-    where: Wyatt's GPS working files
+    where: GPS team working files
 - id: K-G2-3
   goal: G2
   name: Session follow-through
@@ -54,7 +54,7 @@
   unit: "%"
   source:
     title: GPS Training Impact KPI framework (2026-09-23)
-    where: Wyatt's GPS working files
+    where: GPS team working files
 - id: K-G3-1
   goal: G3
   name: Backlog items scored
