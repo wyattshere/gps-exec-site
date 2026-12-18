@@ -2,4 +2,67 @@
 # Every number needs a source and an as_of date. Leave value empty while a
 # measure is being set up; the site then shows "Being measured".
 # Fields: id, goal, name, definition, value, unit, as_of, compare_value, compare_label, target, source
-[]
+- id: K-G1-1
+  goal: G1
+  name: Dashboards traced to source fields
+  definition: Dashboards whose data has been traced from PowerSchool through Ed-Fi and Stadium in the GPS lineage map.
+  value: 22
+  unit: dashboards
+  detail: 667 PowerSchool fields traced
+  as_of: "2026-12-15"
+  source:
+    title: X-Team meeting deck, 2026-12-15
+    where: Wyatt's GPS working files
+- id: K-G1-2
+  goal: G1
+  name: GPS components with a named business owner
+  definition: Share of inventoried GPS components with a named business owner in the ownership catalog.
+  value:
+  unit: "%"
+  source:
+    title: SCDE GPS Component Ownership Catalog
+    path: 04_GPS Inventory/SCDE_GPS_Component_Ownership_Catalog.xlsx
+- id: K-G2-1
+  goal: G2
+  name: Administrator Navigator users (October)
+  definition: Users of Administrator Navigator during October.
+  value: 2008
+  unit: users
+  as_of: "2026-10"
+  compare_value: 1042
+  compare_label: October 2025
+  source:
+    title: X-Team meeting deck, 2026-12-15
+    where: Wyatt's GPS working files
+- id: K-G2-2
+  goal: G2
+  name: Administrator Navigator views (October)
+  definition: Dashboard views in Administrator Navigator during October.
+  value: 17618
+  unit: views
+  as_of: "2026-10"
+  compare_value: 10413
+  compare_label: October 2025
+  source:
+    title: X-Team meeting deck, 2026-12-15
+    where: Wyatt's GPS working files
+- id: K-G2-3
+  goal: G2
+  name: Session follow-through
+  definition: Of people who attended a GPS session, the share who used a Navigator in the 30 days after. Targets are set after three months of baseline.
+  value:
+  unit: "%"
+  source:
+    title: GPS Training Impact KPI framework (2026-09-23)
+    where: Wyatt's GPS working files
+- id: K-G3-1
+  goal: G3
+  name: Backlog items scored
+  definition: Proposed GPS builds scored by the Core Team on Risk × Value × Confidence (1–27 scale, same as IT Governance).
+  value: 18
+  unit: items
+  detail: Scored by 8 Core Team members
+  as_of: "2026-12-15"
+  source:
+    title: X-Team meeting minutes, 2026-12-15
+    path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx

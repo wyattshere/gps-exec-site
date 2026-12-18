@@ -13,107 +13,278 @@
 
 - id: O1
   title: Conduct a Comprehensive GPS Landscape Analysis
-  objective: Establish a shared, evidence-based understanding of the current GPS environment to inform standards,
-    prioritization, and investment decisions.
-  supports:
-  - G1
-  - G3
+  objective: Establish a shared, evidence-based understanding of the current GPS environment to inform standards, prioritization, and investment decisions.
+  supports: [G1, G3]
   timing: Q1–Q2
   owners: Core Team (Data, IT, Product)
   deliverables:
-  - name: GPS Landscape & Inventory Report
+    - name: GPS Landscape & Inventory Report
+      status: in_progress
+      note: >-
+        The pieces exist (component inventory, architecture overview, cost and contract inventory).
+        Combining them into one report was planned on 2026-10-19 but had not started then.
+      evidence:
+        - title: GPS Landscape Reconciliation kickoff brief (2026-10-19)
+          where: Wyatt's GPS working files
   activities:
-  - name: Define GPS Scope (e.g., Teacher Nav, Admin Nav, + ???).
-  - name: Inventory all GPS data assets and services.
-  - name: Document data asset/service purpose, primary users, ownership, data sources, refresh cadence, and validation
-      practices.
-  - name: Assess technical architecture and integrations.
-  - name: Analyze adoption and utilization metrics across user groups.
-  - name: Develop a high-level view of GPS cost structure and sustainability considerations.
+    - name: Define GPS Scope (e.g., Teacher Nav, Admin Nav, + ???).
+      status: done
+      note: >-
+        The X-Team ratified the working definition of GPS on 2026-04-27, and the charter adds a
+        scope line. The three-tier "is it GPS?" boundary rule is still a draft.
+      evidence:
+        - title: GPS Working Definition Memo (2026-04-27)
+          path: GPS_Working_Definition_Memo.docx
+        - title: GPS Boundary Conditions (draft)
+          path: 02_Core Team/03_Deliverables/GPS Boundary Conditions.docx
+    - name: Inventory all GPS data assets and services.
+      status: in_progress
+      note: Component dossiers were written and reviewed by the Inventory Pod; a one-page inventory report and an ownership catalog exist.
+      evidence:
+        - title: 01 One Page Inventory Report
+          path: 04_GPS Inventory/01 One Page Inventory Report.docx
+        - title: SCDE GPS Component Ownership Catalog
+          path: 04_GPS Inventory/SCDE_GPS_Component_Ownership_Catalog.xlsx
+    - name: Document data asset/service purpose, primary users, ownership, data sources, refresh cadence, and validation practices.
+      status: in_progress
+      note: Each component dossier covers purpose, users, owners, data sources and cadence.
+      evidence:
+        - title: GPS component inventory documents
+          path: 04_GPS Inventory/
+    - name: Assess technical architecture and integrations.
+      status: done
+      note: >-
+        Education Analytics walked the X-Team through the platform end to end in September.
+        A data lineage map now traces 22 dashboards back to 667 PowerSchool fields.
+      evidence:
+        - title: SCDE GPS Infrastructure Overview
+          path: 04_GPS Inventory/SCDE GPS Infrastructure Overview.pdf
+        - title: SCDE GPS Infrastructure - EA Core Stack
+          path: 04_GPS Inventory/SCDE GPS Infrastructure - EA Core Stack.pdf
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+    - name: Analyze adoption and utilization metrics across user groups.
+      status: in_progress
+      note: Ongoing. Administrator Navigator and Teacher Navigator usage is reported monthly.
+      evidence:
+        - title: Administrator Navigator usage reports
+          path: 06_Usage Stats/Admin Nav/
+        - title: X-Team meeting deck, 2026-12-15
+          where: Wyatt's GPS working files
+    - name: Develop a high-level view of GPS cost structure and sustainability considerations.
+      status: done
+      note: All SCDE–Education Analytics contracts and costs are documented in one place, with an index of source documents.
+      evidence:
+        - title: GPS Cost & Contract Inventory Report
+          path: 05_Contracts/GPS_Cost_Contract_Inventory_Report.docx
+        - title: GPS Agreements and Costs
+          path: 05_Contracts/GPS_Agreements_and_Costs.html
+        - title: EA Agreements Governance Review (2026-11-23)
+          path: 02_Core Team/03_Deliverables/RG Request/EA_Agreements_Governance_Review 11_23_2026.pptx
+
 - id: O2
   title: Establish Technical and Visualization Standards
   objective: Define clear, shared standards that govern how GPS is built, secured, visualized, and sustained.
-  supports:
-  - G1
-  - G2
+  supports: [G1, G2]
   timing: Q2–Q3
   owners: Core Team with Governance Review
   deliverables:
-  - name: GPS Technical Standards
-  - name: GPS Visualization & UX Standards
+    - name: GPS Technical Standards
+      status: needs_input
+      note: No published standard found. Related drafts are listed under the activities below.
+    - name: GPS Visualization & UX Standards
+      status: needs_input
+      note: An SCDE Application Style Guide v1.0 exists for SCDE-built tools; no GPS-wide visualization standard found.
   activities:
-  - name: Define technical standards for data integration, validation, security, interoperability, and scalability.
-  - name: Establish visualization and user experience standards covering layout, color, order, branding, navigation,
-      and interface behavior.
-  - name: Document expectations for new dashboards, data sources, and system changes.
+    - name: Define technical standards for data integration, validation, security, interoperability, and scalability.
+      status: in_progress
+      note: >-
+        Draft only. Proposed data access and user management policies were written in November,
+        and the draft backlog criteria say every data transformation lives in dbt on the GPS platform.
+      evidence:
+        - title: GPS Data Access and User Management — Proposed Policies and Gaps Assessment
+          path: 02_Core Team/03_Deliverables/Data Access Info/
+        - title: GPS Strategic Planning Committee Notes (decision criteria, 2026-11-13)
+          path: 02_Core Team/02_Meetings/GPS Strategic Planning Committee Notes.docx
+    - name: Establish visualization and user experience standards covering layout, color, order, branding, navigation, and interface behavior.
+      status: needs_input
+      note: SCDE Application Style Guide v1.0 is referenced in the GPS list of things; status of a GPS-wide standard not found.
+      evidence:
+        - title: GPS List of Things (draft)
+          path: 01_Governance/zz_Planning/GPS_List_Of_Things_Draft.xlsx
+    - name: Document expectations for new dashboards, data sources, and system changes.
+      status: in_progress
+      note: >-
+        An intake pathway was proposed on 2026-12-15: idea submission, initial discovery, GPS
+        governance review, agency-level governance, IT governance, development scheduling.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+
 - id: O3
   title: Align GPS with Program Office Needs and SCDE Systems
-  objective: Improve coherence and reduce duplication by aligning GPS dashboards and functionality with program
-    office needs and related SCDE systems.
-  supports:
-  - G2
-  - G3
+  objective: Improve coherence and reduce duplication by aligning GPS dashboards and functionality with program office needs and related SCDE systems.
+  supports: [G2, G3]
   timing: Q2–Q3
   owners: Core Team with Program Offices
   deliverables:
-  - name: Program Office Systems Inventory
-  - name: GPS Alignment & Rationalization Summary
+    - name: Program Office Systems Inventory
+      status: needs_input
+    - name: GPS Alignment & Rationalization Summary
+      status: needs_input
   activities:
-  - name: Inventory non-GPS systems and tools used by program offices for data, analytics, and reporting.
-  - name: Map overlaps, gaps, and integration opportunities between GPS and existing systems.
-  - name: Validate dashboard relevance and usefulness with program offices.
-  - name: Identify dashboards or processes to enhance, consolidate, integrate, or retire.
-  - name: Identify owners of the GPS data services in SCDE program offices. Establish shared ownership and governance.
-  - name: Define SCDE program office and school district stakeholder use cases for GPS data services.
+    - name: Inventory non-GPS systems and tools used by program offices for data, analytics, and reporting.
+      status: needs_input
+      evidence:
+        - title: GPS System Governance Register (possible starting point)
+          path: 04_GPS Inventory/GPS_System_Governance_Register.xlsx
+    - name: Map overlaps, gaps, and integration opportunities between GPS and existing systems.
+      status: in_progress
+      evidence:
+        - title: Memo — Platform Alignment and GPS Portfolio Integration (2026-06-25)
+          path: 01_Governance/zz_Planning/Memo_Platform Alignment and GPS Portfolio Integration.docx
+    - name: Validate dashboard relevance and usefulness with program offices.
+      status: in_progress
+      note: GPS user interviews ran in December 2026 and summaries were posted.
+      evidence:
+        - title: User Interview Summaries
+          path: User Interviews/User Interview Summaries.docx
+    - name: Identify dashboards or processes to enhance, consolidate, integrate, or retire.
+      status: needs_input
+      note: The 2026-12-15 meeting flagged SAS BI portal retirement as a risk to plan for.
+    - name: Identify owners of the GPS data services in SCDE program offices. Establish shared ownership and governance.
+      status: in_progress
+      note: Component owners are being listed, with gaps to bring to the governance layer.
+      evidence:
+        - title: SCDE GPS Component Ownership Catalog
+          path: 04_GPS Inventory/SCDE_GPS_Component_Ownership_Catalog.xlsx
+        - title: GPS Strategic Planning Committee Notes (2026-10-30)
+          path: 02_Core Team/02_Meetings/GPS Strategic Planning Committee Notes.docx
+    - name: Define SCDE program office and school district stakeholder use cases for GPS data services.
+      status: in_progress
+      evidence:
+        - title: GPS List of Things (draft), Use Cases and Personas tabs
+          path: 01_Governance/zz_Planning/GPS_List_Of_Things_Draft.xlsx
+
 - id: O4
   title: Define and Map Major GPS Initiatives
-  objective: Create clarity and accountability around major GPS initiatives and how they fit into the broader GPS
-    ecosystem.
-  supports:
-  - G3
+  objective: Create clarity and accountability around major GPS initiatives and how they fit into the broader GPS ecosystem.
+  supports: [G3]
   timing: Q2–Q3
   owners: Initiative Leads with Core Team Support
   deliverables:
-  - name: GPS Initiative Maps
-  - name: Ownership and Dependency Matrix
+    - name: GPS Initiative Maps
+      status: needs_input
+    - name: Ownership and Dependency Matrix
+      status: needs_input
   activities:
-  - name: Define scope, objectives, and success criteria for major initiatives (e.g., Career Pathways, Statewide
-      Financial Data Platform, Educator Preparation).
-  - name: Identify ownership, dependencies, timelines, and integration points with existing systems and data.
-  - name: Establish clear workspaces and coordination structures for each initiative.
+    - name: Define scope, objectives, and success criteria for major initiatives (e.g., Career Pathways, Statewide Financial Data Platform, Educator Preparation).
+      status: in_progress
+      note: Backlog epics written in October cover several major initiatives, including financial data, CTE credentials and ESTF data.
+      evidence:
+        - title: GPS backlog epics
+          path: 07_Backlog/epics/
+    - name: Identify ownership, dependencies, timelines, and integration points with existing systems and data.
+      status: in_progress
+      note: Each epic names an owner and dependencies. ESTF reporting targets the 2027–28 school year.
+      evidence:
+        - title: GPS backlog epics
+          path: 07_Backlog/epics/
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+    - name: Establish clear workspaces and coordination structures for each initiative.
+      status: in_progress
+      note: Execution pods (Inventory Pod, Comms Pod) are running, with a pod leader toolkit.
+      evidence:
+        - title: Pod Master List
+          path: 03_Pods/Pod Master List.docx
+
 - id: O5
   title: Build Internal SCDE Capacity to Use and Evolve GPS
   objective: Strengthen SCDE's ability to effectively use, maintain, and enhance GPS over time.
-  supports:
-  - G2
-  - G3
+  supports: [G2, G3]
   timing: Q3–Q4
   owners: Core Team with Training and IT Partners
   deliverables:
-  - name: GPS Capability & Stewardship Plan
+    - name: GPS Capability & Stewardship Plan
+      status: in_progress
+      note: A draft GPS operating model exists.
+      evidence:
+        - title: DRAFT GPS Operating Model
+          path: 02_Core Team/01_Structure/DRAFT GPS Operating Model.docx
   activities:
-  - name: Expand internal capabilities for data access, user analytics, dashboard development, and data analysis.
-  - name: Define roles and expectations for ongoing GPS stewardship.
-  - name: Develop onboarding, refresher, and role-based user engagement efforts to support effective use by SCDE
-      staff.
-  - name: Engage with SCDE offices to define future use cases for GPS data services.
-  - name: Coordinate speaking engagements/training session delivery with SCDE staff.
+    - name: Expand internal capabilities for data access, user analytics, dashboard development, and data analysis.
+      status: in_progress
+      note: SCDE now co-develops accountability code with Education Analytics and updates assessment loading templates itself.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+    - name: Define roles and expectations for ongoing GPS stewardship.
+      status: in_progress
+      evidence:
+        - title: DRAFT GPS Operating Model
+          path: 02_Core Team/01_Structure/DRAFT GPS Operating Model.docx
+        - title: DRAFT GPS Team Structure
+          path: 02_Core Team/01_Structure/DRAFT GPS Team Structure.docx
+    - name: Develop onboarding, refresher, and role-based user engagement efforts to support effective use by SCDE staff.
+      status: in_progress
+      note: Dashboard walkthroughs and one-pagers are in use; a training-impact measurement framework was set in September.
+      evidence:
+        - title: GPS Training Impact KPI framework (2026-09-23)
+          where: Wyatt's GPS working files
+    - name: Engage with SCDE offices to define future use cases for GPS data services.
+      status: in_progress
+      evidence:
+        - title: User Interview Summaries
+          path: User Interviews/User Interview Summaries.docx
+    - name: Coordinate speaking engagements/training session delivery with SCDE staff.
+      status: in_progress
+      note: >-
+        Ongoing. Testing and Accountability Roundtables, an Ed-Fi Summit talk, and a Predictions
+        and Targets workshop with SCDE coaches since the last report.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+
 - id: O6
   title: Prioritize and Deliver High-Value Enhancements and Year 2 Roadmap
   objective: Deliver near-term value while setting up disciplined execution beyond Year 1.
-  supports:
-  - G2
-  - G3
+  supports: [G2, G3]
   timing: Q3–Q4
   owners: Core Team with Governance Approval
   deliverables:
-  - name: Released or Piloted Enhancements
-  - name: Year 2 GPS Roadmap
-  - name: Budget proposal for Year 2+
+    - name: Released or Piloted Enhancements
+      status: needs_input
+    - name: Year 2 GPS Roadmap
+      status: in_progress
+      note: Wyatt is drafting a one- to two-year GPS strategic plan for X-Team review before the January 2027 meeting.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+    - name: Budget proposal for Year 2+
+      status: needs_input
   activities:
-  - name: Identify and prioritize new dashboards, data integrations, and validation improvements.
-  - name: Develop GPS vision aligned with data services needs of internal, school district, legislative, and public
-      groups.
-  - name: Coordinate budgets for GPS expansion.
-  - name: Deliver selected enhancements through pilots or releases.
-  - name: Define sequencing, dependencies, and priorities for Year 2.
+    - name: Identify and prioritize new dashboards, data integrations, and validation improvements.
+      status: in_progress
+      note: >-
+        The Core Team scored 18 backlog items on Risk × Value × Confidence. Final prioritization
+        was not decided on 2026-12-15; agency priorities will be added to the scoring.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+    - name: Develop GPS vision aligned with data services needs of internal, school district, legislative, and public groups.
+      status: in_progress
+      note: Four user environments discussed on 2026-12-15 (Teacher, Administrator, SCDE and State Navigator); public-facing access raised as a strategic priority.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx
+    - name: Coordinate budgets for GPS expansion.
+      status: needs_input
+    - name: Deliver selected enhancements through pilots or releases.
+      status: needs_input
+    - name: Define sequencing, dependencies, and priorities for Year 2.
+      status: in_progress
+      note: Part of the strategic plan due before the January 2027 X-Team meeting.
+      evidence:
+        - title: X-Team meeting minutes, 2026-12-15
+          path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx

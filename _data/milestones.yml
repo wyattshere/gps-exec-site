@@ -1,2 +1,24 @@
 # Dated milestones and decisions. Newest last. Each needs a source.
-[]
+- date: "2026-03-11"
+  title: X-Team kickoff
+  source: {title: Kickoff meeting notes, path: 01_Governance/05_Meetings/CoPilot Meeting Notes/3_11_26 Kickoff.docx}
+- date: "2026-04-27"
+  title: Working definition of GPS ratified
+  source: {title: GPS Working Definition Memo, path: GPS_Working_Definition_Memo.docx}
+- date: "2026-09-22"
+  title: Education Analytics walks the X-Team through the GPS platform end to end
+  source: {title: X-Team Meeting Schedule 2026–27, path: 01_Governance/zz_Planning/GPS_XTeam_Meeting_Schedule_2026-27 (1).docx}
+- date: "2026-10-19"
+  title: Charter goals, principles and governance stakeholders agreed by the Strategic Planning Committee
+  source: {title: GPS Strategic Planning Committee Notes, path: 02_Core Team/02_Meetings/GPS Strategic Planning Committee Notes.docx}
+- date: "2026-12-15"
+  title: 18 backlog items scored; X-Team shifts to an agency-aligned GPS strategy
+  source: {title: X-Team meeting minutes, path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx}
+- date: "2027-01"
+  title: Draft one- to two-year GPS strategic plan reviewed by the X-Team
+  upcoming: true
+  source: {title: X-Team meeting minutes, path: 01_Governance/05_Meetings/CoPilot Meeting Notes/12_15_26.docx}
+- date: "2027-02"
+  title: Monthly X-Team cadence begins
+  upcoming: true
+  source: {title: X-Team Meeting Schedule 2026–27, path: 01_Governance/zz_Planning/GPS_XTeam_Meeting_Schedule_2026-27 (1).docx}

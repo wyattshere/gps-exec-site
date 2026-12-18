@@ -5,5 +5,7 @@ short_name: GPS
 full_name: Growing Pathways for Students
 year1_label: "Year 1"
 year1_start: "2026-03-11"   # X-Team kickoff meeting
+year1_end: "2027-03-31"     # TO CONFIRM: Wyatt recalls Year 1 ends in March
+as_of: "2026-12-18"         # date the statuses on this site were last reviewed
 owner: Wyatt Cothran, SCDE Deputy CIO, GPS Initiative Lead
 sources_base: "https://scdoe.sharepoint.com/sites/X-TeamGPSGrowingPathwaysforStudents_Group/Shared%20Documents/General/"
