@@ -123,7 +123,9 @@
     }));
   }
   function year1Progress(){
-    if (!site.year1_start || !site.year1_end) return null;
+    if (!site.year1_start) return null;
+    if (!site.year1_end) return el("div", null, el("div", {class:"src"}, (site.year1_label || "Year 1") + " timeline"),
+      el("div", {class:"stat", style:"font-size:28px"}, "Started " + String(site.year1_start)), el("div", {class:"src"}, "X-Team kickoff meeting"));
     var s = new Date(site.year1_start), e = new Date(site.year1_end), now = new Date(site.as_of || Date.now());
     var pct = Math.max(0, Math.min(100, Math.round((now - s) / (e - s) * 100)));
     return el("div", null,
