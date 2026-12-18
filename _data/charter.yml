@@ -1,0 +1,74 @@
+# Source: GPS X-Team Charter DRAFT V2 (01_Governance/01_Charter), agreed by the
+# GPS Strategic Planning Committee on 2026-10-19. Wording is copied from the charter.
+source:
+  title: GPS X-Team Charter DRAFT V2
+  path: 01_Governance/01_Charter/GPS X-Team Charter DRAFT V2.docx
+sentence: >-
+  GPS is South Carolina's decision-support data ecosystem: Administrator & Teacher
+  Navigators plus over two dozen connected tools and dashboards, all running on one
+  shared, secure data foundation, so educators and leaders act on the same trusted numbers.
+scope_line: >-
+  GPS provides trusted data, analytics, and decision-support capabilities and is not
+  intended to serve as a comprehensive instructional technology platform.
+mission: >-
+  To guide the evolution of Growing Pathways for Students (GPS) as South Carolina's
+  statewide PK–12 and beyond decision-support ecosystem, ensuring that data, analytics,
+  and technology investments are aligned with stakeholder needs, built on sustainable
+  foundations, and focused on improving outcomes for students.
+vision: >-
+  By 2029, GPS is South Carolina's trusted data ecosystem, providing intuitive, coherent,
+  accessible, and sustainable data services that support decision-making across the
+  education system. Through a shared data foundation, GPS enables educators, leaders,
+  and policymakers to access the information they need, when they need it, with a
+  reliable portfolio of data services.
+purpose: >-
+  The GPS X-Team serves as the strategic governance body responsible for ensuring GPS
+  evolves in a coordinated, sustainable, and purposeful manner.
+xteam_exists_to:
+  - Align GPS priorities and investments with the strategic goals of the South Carolina Department of Education.
+  - Prioritize opportunities that deliver the greatest value to educators, districts, agency leaders, and policymakers.
+  - Guide the long-term sustainability and stewardship of GPS.
+principles:
+  - name: Intuitive
+    text: We design GPS around the needs of educators, leaders, districts, and other users, building extremely intuitive data services designed to support better decisions and outcomes.
+  - name: Coherent
+    text: We promote a connected ecosystem that reduces duplication, encourages collaboration, and creates consistent experience across GPS services.
+  - name: Transparent
+    text: We strive for clarity in ownership, priorities, decisions, and stewardship so that stakeholders understand how and why decisions are made.
+  - name: Sustainable
+    text: We make decisions with long-term support, capacity, funding, and stewardship in mind to ensure GPS remains viable and valuable over time.
+  - name: Intentional
+    text: We evolve GPS through deliberate governance, disciplined prioritization, and alignment with strategic objectives rather than ad hoc expansion.
+roles:
+  - role: Initiative Lead
+    who: Wyatt Cothran, SCDE Deputy CIO
+    does: Initiative owner. Sets vision, prioritizes work, coordinates across functions.
+  - role: Key Stakeholders (Governance Layer)
+    who: >-
+      Rebecca Gunnlaugsson, Chief of Staff; Dan Ralyea, Chief Innovation Officer; Alex Farquharson,
+      Agency Ops Executive Director; Jeff Childers, Chief Information Officer; Abbey Duggins, Chief
+      Academic Officer; Lilla Toal-Mandsager, Executive Director, Teaching & Continuous Improvement;
+      Vann Holden, Chief Research Officer; Christy Cox, Comms Director; Ryas Chapman, Enterprise
+      Transformation Director; Sarah Rambo, I&S Strategic Project Manager
+    does: Provide governance, resource alignment and set direction. Meet regularly. Conduct post-cycle retrospectives for continuous improvement.
+  - role: Core Team
+    who: >-
+      Dedicated staff from SCDE IT, Implementation & Support, and other offices: Marcus Branch,
+      Edward Bosko, Joshua Kirkpatrick, Melwin Varghese, Laura Cohren, Wendy Stephens
+    does: Execute regular, ongoing work, including project management needs. Bring a strategizing spirit to the group including assessing backlog, setting a future forward development path, provide continuous improvement and enhancement efforts.
+  - role: Flexible Stakeholders and Execution Pods
+    who: Rotating staff from SCDE Deputies, Directors, Program Offices, and other staff (e.g. Finance, OFSA, OAS, OLE, OCR, OSES)
+    does: Assigned for guidance and work based on project phase/need.
+  - role: Advisory Contributors
+    who: >-
+      Ellen Weaver, State Superintendent of Education; Dana Yow, Executive Director, EOC; Dr. Matthew
+      Lavery, Deputy Director, EOC; Jay Lindler, Director, Palmetto Data Collaborative; Ben Dederich,
+      Director of Software Solutions, Education Analytics
+    does: Looped in when appropriate for expertise or review.
+annual_cycle:
+  - Review last cycle outcomes
+  - Collect a backlog for GPS ecosystem
+  - Assess and propose ranking for GPS Backlog
+  - Map priorities for upcoming year and delivery schedule
+  - Implement process improvements
+  - Collect feedback, refine, and repeat

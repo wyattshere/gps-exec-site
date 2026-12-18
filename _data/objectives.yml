@@ -1,0 +1,119 @@
+# Year 1 objectives, from the charter appendix "Year 1 (2026) Roadmap & Deliverables".
+# Objective text, activities, deliverables, timing and owners are copied from the charter.
+#
+# status: done | in_progress | not_started | needs_input
+#   needs_input = no evidence found yet; an owner should report status.
+# evidence: where the status comes from. `path` is relative to the X-Team SharePoint
+#   document library (see sources_base in site.yml). Leave `path` out for files that
+#   only live in someone's OneDrive and name the owner in `where`.
+#
+# Goal mapping note: the charter appendix still uses the earlier goal names
+# ("Build and Sustain Technical Architecture" = G1, "Deliver Intuitive Visualizations
+# and Training" = G2, "Evolve GPS in Alignment with SCDE Priorities" = G3).
+
+- id: O1
+  title: Conduct a Comprehensive GPS Landscape Analysis
+  objective: Establish a shared, evidence-based understanding of the current GPS environment to inform standards,
+    prioritization, and investment decisions.
+  supports:
+  - G1
+  - G3
+  timing: Q1–Q2
+  owners: Core Team (Data, IT, Product)
+  deliverables:
+  - name: GPS Landscape & Inventory Report
+  activities:
+  - name: Define GPS Scope (e.g., Teacher Nav, Admin Nav, + ???).
+  - name: Inventory all GPS data assets and services.
+  - name: Document data asset/service purpose, primary users, ownership, data sources, refresh cadence, and validation
+      practices.
+  - name: Assess technical architecture and integrations.
+  - name: Analyze adoption and utilization metrics across user groups.
+  - name: Develop a high-level view of GPS cost structure and sustainability considerations.
+- id: O2
+  title: Establish Technical and Visualization Standards
+  objective: Define clear, shared standards that govern how GPS is built, secured, visualized, and sustained.
+  supports:
+  - G1
+  - G2
+  timing: Q2–Q3
+  owners: Core Team with Governance Review
+  deliverables:
+  - name: GPS Technical Standards
+  - name: GPS Visualization & UX Standards
+  activities:
+  - name: Define technical standards for data integration, validation, security, interoperability, and scalability.
+  - name: Establish visualization and user experience standards covering layout, color, order, branding, navigation,
+      and interface behavior.
+  - name: Document expectations for new dashboards, data sources, and system changes.
+- id: O3
+  title: Align GPS with Program Office Needs and SCDE Systems
+  objective: Improve coherence and reduce duplication by aligning GPS dashboards and functionality with program
+    office needs and related SCDE systems.
+  supports:
+  - G2
+  - G3
+  timing: Q2–Q3
+  owners: Core Team with Program Offices
+  deliverables:
+  - name: Program Office Systems Inventory
+  - name: GPS Alignment & Rationalization Summary
+  activities:
+  - name: Inventory non-GPS systems and tools used by program offices for data, analytics, and reporting.
+  - name: Map overlaps, gaps, and integration opportunities between GPS and existing systems.
+  - name: Validate dashboard relevance and usefulness with program offices.
+  - name: Identify dashboards or processes to enhance, consolidate, integrate, or retire.
+  - name: Identify owners of the GPS data services in SCDE program offices. Establish shared ownership and governance.
+  - name: Define SCDE program office and school district stakeholder use cases for GPS data services.
+- id: O4
+  title: Define and Map Major GPS Initiatives
+  objective: Create clarity and accountability around major GPS initiatives and how they fit into the broader GPS
+    ecosystem.
+  supports:
+  - G3
+  timing: Q2–Q3
+  owners: Initiative Leads with Core Team Support
+  deliverables:
+  - name: GPS Initiative Maps
+  - name: Ownership and Dependency Matrix
+  activities:
+  - name: Define scope, objectives, and success criteria for major initiatives (e.g., Career Pathways, Statewide
+      Financial Data Platform, Educator Preparation).
+  - name: Identify ownership, dependencies, timelines, and integration points with existing systems and data.
+  - name: Establish clear workspaces and coordination structures for each initiative.
+- id: O5
+  title: Build Internal SCDE Capacity to Use and Evolve GPS
+  objective: Strengthen SCDE's ability to effectively use, maintain, and enhance GPS over time.
+  supports:
+  - G2
+  - G3
+  timing: Q3–Q4
+  owners: Core Team with Training and IT Partners
+  deliverables:
+  - name: GPS Capability & Stewardship Plan
+  activities:
+  - name: Expand internal capabilities for data access, user analytics, dashboard development, and data analysis.
+  - name: Define roles and expectations for ongoing GPS stewardship.
+  - name: Develop onboarding, refresher, and role-based user engagement efforts to support effective use by SCDE
+      staff.
+  - name: Engage with SCDE offices to define future use cases for GPS data services.
+  - name: Coordinate speaking engagements/training session delivery with SCDE staff.
+- id: O6
+  title: Prioritize and Deliver High-Value Enhancements and Year 2 Roadmap
+  objective: Deliver near-term value while setting up disciplined execution beyond Year 1.
+  supports:
+  - G2
+  - G3
+  timing: Q3–Q4
+  owners: Core Team with Governance Approval
+  deliverables:
+  - name: Released or Piloted Enhancements
+  - name: Year 2 GPS Roadmap
+  - name: Budget proposal for Year 2+
+  activities:
+  - name: Identify and prioritize new dashboards, data integrations, and validation improvements.
+  - name: Develop GPS vision aligned with data services needs of internal, school district, legislative, and public
+      groups.
+  - name: Coordinate budgets for GPS expansion.
+  - name: Deliver selected enhancements through pilots or releases.
+  - name: Define sequencing, dependencies, and priorities for Year 2.

@@ -1,0 +1,25 @@
+# The charter's three strategic goals. Source: GPS X-Team Charter DRAFT V2.
+- id: G1
+  name: Build a Trusted Foundation
+  statement: >-
+    Establish and maintain a modern, secure, and sustainable GPS ecosystem supported by clear
+    ownership, shared standards, and confidence in the data that informs decision-making.
+  success: >-
+    Stakeholders understand what GPS is, know where to find trusted information, and have
+    confidence in the systems, data, and governance that support the ecosystem.
+- id: G2
+  name: Deliver Meaningful User Value
+  statement: >-
+    Provide data services that help SCDE Program Offices, educators, leaders, policymakers, and
+    districts answer important questions, make informed decisions, and improve outcomes.
+  success: >-
+    GPS products are useful, intuitive, accessible, and consistently support the needs of those
+    they are designed to serve.
+- id: G3
+  name: Govern Growth Strategically
+  statement: >-
+    Ensure GPS evolves deliberately through thoughtful prioritization, coordinated investment
+    decisions, and alignment with agency priorities and stakeholder needs.
+  success: >-
+    New opportunities are evaluated consistently, resources are directed toward the highest-value
+    initiatives, and GPS continues to mature as a cohesive statewide ecosystem.

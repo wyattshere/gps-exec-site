@@ -1,0 +1,5 @@
+# KPIs, grouped by the goal they support.
+# Every number needs a source and an as_of date. Leave value empty while a
+# measure is being set up; the site then shows "Being measured".
+# Fields: id, goal, name, definition, value, unit, as_of, compare_value, compare_label, target, source
+[]

@@ -1,0 +1,31 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPS Executive Resource Site</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">GPS</span><span><strong>Growing Pathways for Students</strong><small id="org"></small></span></a>
+    <nav aria-label="Main">
+      <a href="#/" data-nav="home">Overview</a>
+      <a href="#/activities" data-nav="activities">All activities</a>
+      <a href="#/milestones" data-nav="milestones">Milestones</a>
+      <a href="#/charter" data-nav="charter">Charter</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"></main>
+<footer class="wrap foot" id="foot"></footer>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script id="gps-data" type="application/json">{{ site.data | jsonify }}</script>
+<script src="assets/app.js"></script>
+</body>
+</html>
