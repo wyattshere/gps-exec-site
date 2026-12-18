@@ -27,7 +27,7 @@ You do not need to install anything. Everything below happens on github.com.
 
 - `needs_input` shows as "Status needed". Use it when nobody has reported a status yet.
 - Any other status needs `evidence` or a `note` saying where it comes from.
-- For a file outside the X-Team SharePoint library, use `where:` instead of `path:`, for example `where: Wyatt's GPS working files`. For a public web page use `url:`.
+- For a file outside the X-Team SharePoint library, use `where:` instead of `path:`, for example `where: GPS team working files`. For a public web page use `url:`.
 
 ### Add or update a KPI
 
@@ -44,7 +44,7 @@ You do not need to install anything. Everything below happens on github.com.
   target:                      # optional
   source:
     title: X-Team meeting deck, 2026-12-15
-    where: Wyatt's GPS working files
+    where: GPS team working files
 ```
 
 ### Add a milestone
